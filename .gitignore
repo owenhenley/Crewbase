@@ -1,0 +1,16 @@
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+xcuserdata/
+*.xcuserstate
+*.hmap
+
+# macOS
+.DS_Store
+
+# App packaging
+dist/
+*.dSYM
+*.dSYM.zip
